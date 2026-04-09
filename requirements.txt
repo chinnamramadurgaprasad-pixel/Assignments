@@ -1,0 +1,10 @@
+django
+djangorestframework
+streamlit
+langchain
+langgraph
+openai
+psycopg2
+redis
+python-dotenv
+mysql
